@@ -1,1 +1,1 @@
-Welcome to the revivokemon wiki!
+In this wiki is legal information.
